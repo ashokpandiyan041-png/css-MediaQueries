@@ -1,0 +1,34 @@
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;    
+}
+
+.container{
+    border: 2px solid black;
+    height: 100vh;
+    display: flex;
+    gap: 10px;
+    padding: 10px;
+}
+.class{
+    border: 2px solid black;
+    height: 100px;
+    width: 33%; 
+  
+}
+
+@media(max-width:758px){
+    .container {
+        flex-direction: column;
+        align-items: center;
+    }
+    .class{
+        width: 90%;
+    }
+}
+@media(max-width:298px){
+    .class{
+        font-size: 10px;
+    }
+}
